@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Okut iPhone Fullscreen",
+  "short_name": "Okut",
+  "start_url": "./?homescreen=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
